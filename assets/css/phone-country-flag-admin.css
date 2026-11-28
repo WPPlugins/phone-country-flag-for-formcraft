@@ -1,0 +1,162 @@
+/**
+ * Phone Country Flag for FormCraft - Admin Settings Styling
+ *
+ * @package Phone_Country_Flag_For_FormCraft
+ */
+
+.pcff-admin-wrap,
+.fcpf-admin-wrap {
+	max-width: 1200px;
+	margin-top: 20px;
+}
+
+.pcff-header,
+.fcpf-header {
+	background: linear-gradient(135deg, #1e3a8a 0%, #0284c7 100%);
+	color: #ffffff;
+	padding: 24px 30px;
+	border-radius: 8px;
+	margin-bottom: 24px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.pcff-header .pcff-title,
+.fcpf-header .fcpf-title {
+	color: #ffffff;
+	font-size: 24px;
+	margin: 0 0 8px 0;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.pcff-badge,
+.fcpf-badge {
+	background: rgba(255, 255, 255, 0.2);
+	font-size: 13px;
+	font-weight: 600;
+	padding: 3px 10px;
+	border-radius: 12px;
+	letter-spacing: 0.5px;
+}
+
+.pcff-subtitle,
+.fcpf-subtitle {
+	color: #e0f2fe;
+	font-size: 14px;
+	margin: 0;
+	max-width: 800px;
+}
+
+.pcff-container,
+.fcpf-container {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+}
+
+.pcff-main-content,
+.fcpf-main-content {
+	flex: 1;
+	min-width: 0;
+}
+
+.pcff-sidebar,
+.fcpf-sidebar {
+	width: 320px;
+	flex-shrink: 0;
+}
+
+.pcff-card,
+.fcpf-card {
+	background: #ffffff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	margin-bottom: 24px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.pcff-card-header,
+.fcpf-card-header {
+	padding: 14px 20px;
+	border-bottom: 1px solid #f0f0f1;
+	background: #fafafa;
+	border-radius: 6px 6px 0 0;
+}
+
+.pcff-card-header h2,
+.pcff-card-header h3,
+.fcpf-card-header h2,
+.fcpf-card-header h3 {
+	margin: 0;
+	font-size: 16px;
+	color: #1d2327;
+}
+
+.pcff-card-body,
+.fcpf-card-body {
+	padding: 16px 20px;
+}
+
+.pcff-guide-card,
+.fcpf-guide-card {
+	border-left: 4px solid #0284c7;
+}
+
+.pcff-guide-card code,
+.fcpf-guide-card code {
+	background: #f0fdf4;
+	color: #166534;
+	border: 1px solid #bbf7d0;
+	padding: 2px 6px;
+	font-weight: 600;
+	border-radius: 4px;
+}
+
+.pcff-steps-list,
+.fcpf-steps-list {
+	margin: 12px 0 0 20px;
+	padding: 0;
+	line-height: 1.7;
+}
+
+.pcff-meta-list,
+.fcpf-meta-list {
+	list-style: none;
+	padding: 0;
+	margin: 12px 0 0 0;
+}
+
+.pcff-meta-list li,
+.fcpf-meta-list li {
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+	display: flex;
+	justify-content: space-between;
+}
+
+.pcff-meta-list li:last-child,
+.fcpf-meta-list li:last-child {
+	border-bottom: none;
+}
+
+.pcff-donate-btn,
+.fcpf-donate-btn {
+	display: inline-block;
+	width: 100%;
+	text-align: center;
+	padding: 6px 12px !important;
+	font-weight: 600 !important;
+	color: #0369a1 !important;
+}
+
+@media (max-width: 900px) {
+	.pcff-container,
+	.fcpf-container {
+		flex-direction: column;
+	}
+	.pcff-sidebar,
+	.fcpf-sidebar {
+		width: 100%;
+	}
+}

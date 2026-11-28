@@ -1,0 +1,134 @@
+/**
+ * Phone Country Flag for FormCraft - Frontend Styles
+ *
+ * Ensures clean alignment with FormCraft's custom stylesheets and layout rules.
+ *
+ * @package Phone_Country_Flag_For_FormCraft
+ */
+
+/* Wrapper fills the FormCraft field width */
+.formcraft-css .iti,
+.fc-form .iti,
+form.formcraft_form .iti {
+	width: 100% !important;
+	display: block !important;
+	position: relative !important;
+}
+
+/* Number text must start AFTER the flag + dial code */
+.formcraft-css .iti input,
+.fc-form .iti input,
+form.formcraft_form .iti input {
+	width: 100% !important;
+	box-sizing: border-box !important;
+	padding-left: 62px !important;
+	text-indent: 0 !important;
+	letter-spacing: normal !important;
+}
+
+/* Flag button: full height, centered */
+.formcraft-css .iti .iti__country-container,
+.formcraft-css .iti .iti__flag-container,
+.fc-form .iti .iti__country-container,
+.fc-form .iti .iti__flag-container,
+form.formcraft_form .iti .iti__country-container,
+form.formcraft_form .iti .iti__flag-container {
+	position: absolute !important;
+	top: 0 !important;
+	bottom: 0 !important;
+	left: 0 !important;
+	padding: 0 !important;
+	z-index: 3;
+}
+
+.formcraft-css .iti .iti__selected-country,
+.formcraft-css .iti .iti__selected-flag,
+.fc-form .iti .iti__selected-country,
+.fc-form .iti .iti__selected-flag,
+form.formcraft_form .iti .iti__selected-country,
+form.formcraft_form .iti .iti__selected-flag {
+	display: flex !important;
+	align-items: center !important;
+	height: 100% !important;
+	padding: 0 8px 0 12px !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+	outline: none;
+}
+
+.formcraft-css .iti .iti__flag,
+.fc-form .iti .iti__flag,
+form.formcraft_form .iti .iti__flag {
+	margin: 0 !important;
+}
+
+/* Clean dropdown arrow (FormCraft icon fonts can replace it with odd glyphs) */
+.formcraft-css .iti .iti__arrow,
+.fc-form .iti .iti__arrow,
+form.formcraft_form .iti .iti__arrow {
+	display: block !important;
+	margin-left: 6px !important;
+	width: 0 !important;
+	height: 0 !important;
+	border-left: 3px solid transparent !important;
+	border-right: 3px solid transparent !important;
+	border-top: 4px solid #555 !important;
+	border-bottom: 0 !important;
+	background: none !important;
+	font-size: 0 !important;
+	content: none !important;
+}
+
+.formcraft-css .iti .iti__arrow--up,
+.fc-form .iti .iti__arrow--up,
+form.formcraft_form .iti .iti__arrow--up {
+	border-top: 0 !important;
+	border-bottom: 4px solid #555 !important;
+}
+
+.formcraft-css .iti .iti__arrow::before,
+.formcraft-css .iti .iti__arrow::after,
+.fc-form .iti .iti__arrow::before,
+.fc-form .iti .iti__arrow::after,
+form.formcraft_form .iti .iti__arrow::before,
+form.formcraft_form .iti .iti__arrow::after {
+	content: none !important;
+	display: none !important;
+}
+
+/* Dropdown list above FormCraft layers and modal popups */
+.iti__country-selector,
+.iti__country-list {
+	z-index: 99999 !important;
+	max-width: 90vw;
+	text-align: left;
+}
+
+.iti--detached-country-selector,
+.iti--container {
+	z-index: 99999 !important;
+}
+
+/* Validation styles */
+.phone-country-flag-error,
+.pcff-error,
+.fcpf-error {
+	color: #d63638;
+	font-size: 12px;
+	line-height: 1.4;
+	margin-top: 5px;
+	display: block;
+}
+
+.formcraft-css input.phone-country-flag-invalid,
+.formcraft-css input.pcff-invalid,
+.formcraft-css input.fcpf-invalid,
+.fc-form input.phone-country-flag-invalid,
+.fc-form input.pcff-invalid,
+.fc-form input.fcpf-invalid,
+form.formcraft_form input.phone-country-flag-invalid,
+form.formcraft_form input.pcff-invalid,
+form.formcraft_form input.fcpf-invalid {
+	border-color: #d63638 !important;
+}

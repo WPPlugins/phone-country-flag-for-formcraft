@@ -1,0 +1,193 @@
+# Copyright (C) 2026 Parth Kanani
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Phone Country Flag for FormCraft 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/phone-country-flag-for-formcraft\n"
+"Last-Translator: Parth Kanani <kananiparth1326@gmail.com>\n"
+"Language-Team: English <support@example.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T07:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-18T07:00:00+00:00\n"
+"X-Generator: WP-CLI\n"
+"X-Domain: phone-country-flag-for-formcraft\n"
+
+#: includes/class-phone-country-flag.php:80
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:29
+msgid "FormCraft Phone Flag Settings"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:30
+#: includes/class-phone-country-flag-admin.php:121
+msgid "FormCraft Phone Flag"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:104
+msgid "Settings"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:125
+msgid "Auto-detect visitor country codes and display international phone flags on FormCraft phone and number fields."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:141
+msgid "How to Target Fields in FormCraft"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:147
+msgid "You can target any FormCraft field directly by adding the CSS class %s in FormCraft field settings:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:153
+msgid "Open FormCraft and edit your form."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:154
+msgid "Click on the phone or number field to open its Field Options."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:158
+msgid "Under the \"Extra Classes\" (or \"Custom CSS Class\") setting, enter %s."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:164
+msgid "Save your form. The field will now automatically display the country flag dropdown and dial code!"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:171
+msgid "Field Targeting Settings"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:177
+msgid "Custom Field Class"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:183
+msgid "Add this class to any FormCraft field in Field Options > Extra Class to directly enable the phone country flag."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:188
+msgid "Auto-detect Keywords"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:194
+msgid "Comma-separated keywords. FormCraft fields whose label, placeholder, or name matches one of these words will automatically get the country flag."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:199
+msgid "Custom CSS Selector (Optional)"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:205
+msgid "Optional custom CSS selector for advanced targeting. Leave empty for automatic field detection."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:215
+msgid "Country & GeoIP Settings"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:220
+msgid "Auto-Detect Country"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:224
+msgid "Detect visitor's country automatically from their IP address"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:228
+msgid "Uses browser-based GeoIP lookup (ipwho.is with ipapi.co fallback). The result is cached locally in the visitor's browser for 7 days to eliminate redundant lookups."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:233
+msgid "Default Fallback Country"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:239
+msgid "2-letter ISO country code (e.g., in, us, gb, ca, ae). Used when auto-detection is disabled or fails."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:244
+msgid "Preferred Countries"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:250
+msgid "Comma-separated 2-letter country codes shown at the top of the dropdown list. Example: in,us,gb,ae"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:255
+msgid "Restrict Allowed Countries"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:261
+msgid "Optional. Leave blank to allow all countries, or enter comma-separated codes (e.g., us,ca,gb) to limit options."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:271
+msgid "Phone Number Validation"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:276
+msgid "Real-time Validation"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:280
+msgid "Validate international number format on input blur and change"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:284
+msgid "Validates against Google libphonenumber standards via bundled utils script."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:289
+msgid "Invalid Number Message"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:295
+msgid "Error message displayed beneath the input field when an invalid number is entered."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:303
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:310
+msgid "About Plugin"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:314
+msgid "Phone Country Flag for FormCraft is a high-performance enhancement plugin that adds country flags and dial code detection to FormCraft forms."
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:317
+msgid "Version:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:318
+msgid "Library:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:319
+msgid "Author:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:320
+msgid "License:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:327
+msgid "Support & Donations"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:331
+msgid "If you find this free plugin useful, consider supporting its active development and maintenance:"
+msgstr ""
+
+#: includes/class-phone-country-flag-admin.php:336
+msgid "☕ Support / Donate via Razorpay"
+msgstr ""
+
